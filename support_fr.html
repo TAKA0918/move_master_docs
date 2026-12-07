@@ -3,38 +3,56 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MoveMaster Support</title>
+<title>MoveMaster Assistance</title>
 <style>
-body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; background-color: #f9f9f9; text-align: left; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", Meiryo, sans-serif; line-height: 1.7; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; background-color: #f9f9f9; text-align: start; overflow-wrap: break-word; }
 .container { background: #fff; padding: 40px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
 h1 { border-bottom: 2px solid #0056b3; padding-bottom: 10px; color: #0056b3; }
-h3 { margin-top: 30px; color: #333; border-left: 4px solid #0056b3; padding-left: 10px; }
+h2 { font-size: 1.2em; margin-top: 30px; color: #333; border-inline-start: 4px solid #0056b3; padding-inline-start: 10px; }
+p { margin-bottom: 15px; }
+.notice { background-color: #f0f5fa; border-radius: 6px; padding: 14px 16px; }
 .footer { margin-top: 50px; font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 20px; text-align: center; }
 .button { display: inline-block; padding: 10px 20px; background-color: #0056b3; color: #fff; text-decoration: none; border-radius: 5px; margin-top: 10px; }
-ul { padding-left: 20px; }
+ul { padding-inline-start: 24px; margin-bottom: 15px; }
+li { margin-bottom: 8px; }
 a { color: #0056b3; }
+a:focus-visible { outline: 3px solid #0056b3; outline-offset: 4px; }
+@media (max-width: 600px) { body { margin: 16px auto; padding: 0 12px; } .container { padding: 22px; } h1 { font-size: 1.6em; } }
 </style>
 </head>
 <body>
-<div class="container">
-<h1>MoveMaster Support</h1>
-<p>Thank you for using MoveMaster. Please check the following for app usage and troubleshooting.</p>
-<h3>1. Latest Manual</h3>
-<p>Please prioritize checking the 'How to Use' manual inside the app for the latest features.</p>
-<h3>2. Tips for Successful AI Analysis</h3>
-<p>To maintain accuracy, please note the following:</p>
-<ul><li><strong>Prevent overlapping:</strong> Film in a place where you do not overlap with others.</li><li><strong>Stay in frame:</strong> Ensure your body does not go out of the camera angle during movements.</li><li><strong>Mirror reflections:</strong> Minimize reflections in mirrors to prevent AI misdetection.</li></ul>
-<h3>3. Official YouTube Channel</h3>
-<p>We publish usage methods and demo videos.</p>
-<p><a href="https://www.youtube.com/@TakasStyleApp" target="_blank">Taka's Style App (YouTube)</a></p>
-<h3>4. Loading Music Files</h3>
-<p>You can load music files in MoveMaster. Please note that DRM-protected audio files cannot be loaded. Please handle copyrighted music with care.</p>
-<h3>5. Contact Us</h3>
-<p>If you have unresolved issues, please use the form below. The developer 'TAKA' will review it.</p>
-<p><a href="https://forms.gle/DgcdiJNjQrEsaXvE7" class="button" target="_blank">Open Contact Form</a></p>
-<div class="footer">
-<p>(C) 2026 Taka's Style. All rights reserved.</p>
-</div>
-</div>
+<main class="container">
+<h1>MoveMaster Assistance</h1>
+<p>Merci d’utiliser MoveMaster. Retrouvez ici de l’aide pour l’utilisation, les problèmes techniques et les achats Pro.</p>
+
+<h2>1. Guide d’utilisation intégré</h2>
+<p>Dans Assistance → Guide d’utilisation, vous trouverez des informations sur l’analyse du squelette par IA, le contrôle de la posture, les trajectoires du mouvement, l’entraînement à la mémorisation, le montage vidéo, la forme d’onde et l’accentuation du rythme.</p>
+<p class="notice">Certaines instructions, notamment la comparaison de deux vidéos, la lecture par segment et les annotations vidéo, ne reflètent pas encore les dernières fonctionnalités et interfaces. Aucun tutoriel vidéo n’est actuellement disponible. Pour toute question, utilisez le formulaire de contact.</p>
+
+<h2>2. Conseils pour l’analyse par IA</h2>
+<p>L’analyse du squelette par IA fonctionne sur les vidéos enregistrées sur votre appareil. Pour améliorer la détection :</p>
+<ul>
+<li>Évitez que le corps se superpose à d’autres personnes.</li>
+<li>Gardez le corps entier dans le cadre pendant le mouvement.</li>
+<li>Limitez les reflets dans les miroirs.</li>
+</ul>
+
+<h2>3. Importer des fichiers audio</h2>
+<p>Vous pouvez importer des fichiers audio locaux pour vous entraîner. Les fichiers protégés par DRM ne peuvent pas être chargés. Respectez les droits d’auteur.</p>
+
+<h2>4. Restaurer les achats Pro</h2>
+<p>Après une réinstallation ou un changement d’appareil, utilisez le même compte de la boutique que lors de l’achat et sélectionnez Restaurer les achats dans Assistance ou sur l’écran d’achat. Seuls les achats valides peuvent être restaurés ; les abonnements expirés ne le peuvent pas.</p>
+
+<h2>5. Contact</h2>
+<p>Pour toute question sur l’utilisation, un problème ou un achat, utilisez le formulaire ci-dessous. Le développeur TAKA examinera votre message.</p>
+<p>En cas de problème technique, indiquez le modèle de l’appareil, les versions du système et de l’app, ainsi que les étapes ou circonstances du problème.</p>
+<p><a href="https://forms.gle/DgcdiJNjQrEsaXvE7" class="button" target="_blank" rel="noopener">Ouvrir le formulaire de contact</a></p>
+
+<footer class="footer">
+<p><a href="privacy_fr.html">Politique de confidentialité</a> | <a href="terms_fr.html">Conditions d’utilisation</a></p>
+<p>&copy; 2026 TAKA's Style App. All rights reserved.</p>
+</footer>
+</main>
 </body>
 </html>
